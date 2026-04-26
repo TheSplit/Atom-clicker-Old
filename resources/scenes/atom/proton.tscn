@@ -1,0 +1,29 @@
+[gd_scene load_steps=6 format=3 uid="uid://bgn4hggquul8"]
+
+[ext_resource type="PackedScene" uid="uid://ls1ahwq4hfdu" path="res://resources/models/atom/source/proton.fbx" id="1_5jl7h"]
+[ext_resource type="ArrayMesh" uid="uid://bhs765quh22uv" path="res://resources/scripts/upgrade_points/proton_mesh.tres" id="3_dhyfw"]
+
+[sub_resource type="GDScript" id="GDScript_qom2o"]
+script/source = "extends Node3D
+		
+"
+
+[sub_resource type="GDScript" id="GDScript_54w0l"]
+script/source = "extends Area3D
+"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1qtmr"]
+radius = 0.592167
+
+[node name="proton" groups=["neuclon"] instance=ExtResource("1_5jl7h")]
+script = SubResource("GDScript_qom2o")
+
+[node name="Atom_012" parent="." index="0"]
+mesh = ExtResource("3_dhyfw")
+
+[node name="Area3D" type="Area3D" parent="." index="1" groups=["neuclon_area"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.287959, 0)
+script = SubResource("GDScript_54w0l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0"]
+shape = SubResource("SphereShape3D_1qtmr")

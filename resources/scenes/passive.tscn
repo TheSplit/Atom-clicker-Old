@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://disg2ngakap22"]
+
+[sub_resource type="Resource" id="Resource_usvar"]
+metadata/__load_path__ = "res://resources/scripts/passive.gd"
+
+[node name="passive" type="Node"]
+script = SubResource("Resource_usvar")

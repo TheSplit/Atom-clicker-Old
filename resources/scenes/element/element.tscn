@@ -1,0 +1,82 @@
+[gd_scene load_steps=9 format=3 uid="uid://bkh4clpt3ybk0"]
+
+[ext_resource type="Script" uid="uid://ucb654qkexoc" path="res://resources/scripts/element/element.gd" id="1_oom31"]
+[ext_resource type="Texture2D" uid="uid://i7xov5ixlwig" path="res://resources/sprites/UI/element/border_inside.png" id="2_vrov6"]
+[ext_resource type="Script" uid="uid://dbvwjp0mtutp2" path="res://resources/scripts/element/element_data.gd" id="2_xxibq"]
+[ext_resource type="Texture2D" uid="uid://biqwkii1owjod" path="res://resources/sprites/UI/element/border.png" id="3_xxibq"]
+[ext_resource type="Theme" uid="uid://cwtvi2ex3eixd" path="res://resources/themes/unique.tres" id="4_5he6p"]
+[ext_resource type="Shader" uid="uid://s6s0q03fqnld" path="res://resources/shaders/tint.gdshader" id="4_xxibq"]
+
+[sub_resource type="Resource" id="Resource_5he6p"]
+script = ExtResource("2_xxibq")
+symbol = "H"
+element_name = "Hydrogen"
+color = Color(49, 87, 136, 1)
+proton_amount = 1
+neutron_amount = 0
+exp_threshold = 0
+electron_amount = 0
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5he6p"]
+shader = ExtResource("4_xxibq")
+shader_parameter/tint_color = Color(0, 0.469935, 0.875987, 1)
+shader_parameter/intensity = 1.0
+
+[node name="Element" type="Control" node_paths=PackedStringArray("border", "element_name_label", "symbol_label", "number_label")]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_oom31")
+data = SubResource("Resource_5he6p")
+border = NodePath("Border")
+element_name_label = NodePath("CenterContainer/element_name")
+symbol_label = NodePath("CenterContainer2/element_symbol")
+number_label = NodePath("number")
+
+[node name="Inside" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 130.0
+offset_bottom = 130.0
+texture = ExtResource("2_vrov6")
+
+[node name="Border" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_5he6p")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_xxibq")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 95.0
+offset_right = 128.0
+offset_bottom = 118.0
+
+[node name="element_name" type="Label" parent="CenterContainer"]
+layout_mode = 2
+theme = ExtResource("4_5he6p")
+theme_override_font_sizes/font_size = 11
+text = "Hydrogen"
+
+[node name="CenterContainer2" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 129.0
+offset_bottom = 109.0
+metadata/_edit_group_ = true
+
+[node name="element_symbol" type="Label" parent="CenterContainer2"]
+layout_mode = 2
+theme = ExtResource("4_5he6p")
+theme_override_font_sizes/font_size = 70
+text = "H"
+
+[node name="number" type="Label" parent="."]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 31.0
+offset_bottom = 30.0
+text = "1"
+horizontal_alignment = 1

@@ -1,0 +1,1074 @@
+{
+    "elements": [
+      {
+        "symbol": "H",
+        "element_name": "Hydrogen",
+        "color": [0.712262, 0.314301, 0.927205, 1],
+        "proton_amount": 1,
+        "neutron_amount": 0,
+        "electron_amount": 1,
+        "electron_distribution": [1],
+        "exp_threshold": 0
+      },
+      {
+        "symbol": "He",
+        "element_name": "Helium",
+        "color": [0.264912, 0.251457, 0.640297, 1],
+        "proton_amount": 2,
+        "neutron_amount": 2,
+        "electron_amount": 2,
+        "electron_distribution": [2],
+        "exp_threshold": 100
+      },
+      {
+        "symbol": "Li",
+        "element_name": "Lithium",
+        "color": [1, 0.769033, 0.80708, 1],
+        "proton_amount": 3,
+        "neutron_amount": 4,
+        "electron_amount": 3,
+        "electron_distribution": [2, 1],
+        "exp_threshold": 200
+      },
+      {
+        "symbol": "Be",
+        "element_name": "Beryllium",
+        "color": [0.192157, 0.341176, 0.533333, 1],
+        "proton_amount": 4,
+        "neutron_amount": 5,
+        "electron_amount": 4,
+        "electron_distribution": [2, 2],
+        "exp_threshold": 300
+      },
+      {
+        "symbol": "B",
+        "element_name": "Boron",
+        "color": [0.192157, 0.341176, 0.533333, 1],
+        "proton_amount": 5,
+        "neutron_amount": 6,
+        "electron_amount": 5,
+        "electron_distribution": [2, 3],
+        "exp_threshold": 400
+      },
+      {
+        "symbol": "C",
+        "element_name": "Carbon",
+        "color": [0.192157, 0.341176, 0.533333, 1],
+        "proton_amount": 6,
+        "neutron_amount": 6,
+        "electron_amount": 6,
+        "electron_distribution": [2, 4],
+        "exp_threshold": 500
+      },
+      {
+        "symbol": "N",
+        "element_name": "Nitrogen",
+        "color": [0.192157, 0.341176, 0.533333, 1],
+        "proton_amount": 7,
+        "neutron_amount": 7,
+        "electron_amount": 7,
+        "electron_distribution": [2, 5],
+        "exp_threshold": 600
+      },
+      {
+        "symbol": "O",
+        "element_name": "Oxygen",
+        "color": [0.192157, 0.341176, 0.533333, 1],
+        "proton_amount": 8,
+        "neutron_amount": 8,
+        "electron_amount": 8,
+        "electron_distribution": [2, 6],
+        "exp_threshold": 700
+      },
+      {
+        "symbol": "F",
+        "element_name": "Fluorine",
+        "color": [0.2, 0.8, 0.6, 1],
+        "proton_amount": 9,
+        "neutron_amount": 10,
+        "electron_amount": 9,
+        "exp_threshold": 800
+      },
+      {
+        "symbol": "Ne",
+        "element_name": "Neon",
+        "color": [0.9, 0.9, 0.1, 1],
+        "proton_amount": 10,
+        "neutron_amount": 10,
+        "electron_amount": 10,
+        "exp_threshold": 900
+      },
+      {
+        "symbol": "Na",
+        "element_name": "Sodium",
+        "color": [0.7, 0.3, 0.1, 1],
+        "proton_amount": 11,
+        "neutron_amount": 12,
+        "electron_amount": 11,
+        "exp_threshold": 1000
+      },
+      {
+        "symbol": "Mg",
+        "element_name": "Magnesium",
+        "color": [0.2, 0.6, 0.2, 1],
+        "proton_amount": 12,
+        "neutron_amount": 12,
+        "electron_amount": 12,
+        "exp_threshold": 1100
+      },
+      {
+        "symbol": "Al",
+        "element_name": "Aluminum",
+        "color": [0.8, 0.8, 0.8, 1],
+        "proton_amount": 13,
+        "neutron_amount": 14,
+        "electron_amount": 13,
+        "exp_threshold": 1200
+      },
+      {
+        "symbol": "Si",
+        "element_name": "Silicon",
+        "color": [0.5, 0.5, 0.5, 1],
+        "proton_amount": 14,
+        "neutron_amount": 14,
+        "electron_amount": 14,
+        "exp_threshold": 1300
+      },
+      {
+        "symbol": "P",
+        "element_name": "Phosphorus",
+        "color": [1.0, 0.5, 0.0, 1],
+        "proton_amount": 15,
+        "neutron_amount": 16,
+        "electron_amount": 15,
+        "exp_threshold": 1400
+      },
+      {
+        "symbol": "S",
+        "element_name": "Sulfur",
+        "color": [1.0, 0.9, 0.2, 1],
+        "proton_amount": 16,
+        "neutron_amount": 16,
+        "electron_amount": 16,
+        "exp_threshold": 1500
+      },
+      {
+        "symbol": "Cl",
+        "element_name": "Chlorine",
+        "color": [0.2, 0.8, 0.2, 1],
+        "proton_amount": 17,
+        "neutron_amount": 18,
+        "electron_amount": 17,
+        "exp_threshold": 1600
+      },
+      {
+        "symbol": "Ar",
+        "element_name": "Argon",
+        "color": [0.9, 0.3, 0.3, 1],
+        "proton_amount": 18,
+        "neutron_amount": 22,
+        "electron_amount": 18,
+        "exp_threshold": 1700
+      },
+        {
+        "symbol": "K",
+        "element_name": "Potassium",
+        "color": [0.6, 0.2, 0.8, 1],
+        "proton_amount": 19,
+        "neutron_amount": 20,
+        "electron_amount": 19,
+        "exp_threshold": 1800
+        },
+        {
+        "symbol": "Ca",
+        "element_name": "Calcium",
+        "color": [0.9, 0.9, 0.1, 1],
+        "proton_amount": 20,
+        "neutron_amount": 20,
+        "electron_amount": 20,
+        "exp_threshold": 1900
+        },
+        {
+        "symbol": "Sc",
+        "element_name": "Scandium",
+        "color": [0.7, 0.7, 0.7, 1],
+        "proton_amount": 21,
+        "neutron_amount": 24,
+        "electron_amount": 21,
+        "exp_threshold": 2000
+        },
+        {
+        "symbol": "Ti",
+        "element_name": "Titanium",
+        "color": [0.5, 0.5, 0.5, 1],
+        "proton_amount": 22,
+        "neutron_amount": 26,
+        "electron_amount": 22,
+        "exp_threshold": 2100
+        },
+        {
+        "symbol": "V",
+        "element_name": "Vanadium",
+        "color": [0.4, 0.4, 0.6, 1],
+        "proton_amount": 23,
+        "neutron_amount": 28,
+        "electron_amount": 23,
+        "exp_threshold": 2200
+        },
+        {
+        "symbol": "Cr",
+        "element_name": "Chromium",
+        "color": [0.7, 0.5, 0.1, 1],
+        "proton_amount": 24,
+        "neutron_amount": 28,
+        "electron_amount": 24,
+        "exp_threshold": 2300
+        },
+        {
+        "symbol": "Mn",
+        "element_name": "Manganese",
+        "color": [0.8, 0.4, 0.6, 1],
+        "proton_amount": 25,
+        "neutron_amount": 30,
+        "electron_amount": 25,
+        "exp_threshold": 2400
+        },
+        {
+        "symbol": "Fe",
+        "element_name": "Iron",
+        "color": [0.8, 0.4, 0.2, 1],
+        "proton_amount": 26,
+        "neutron_amount": 30,
+        "electron_amount": 26,
+        "exp_threshold": 2500
+        },
+        {
+        "symbol": "Co",
+        "element_name": "Cobalt",
+        "color": [0.2, 0.4, 0.8, 1],
+        "proton_amount": 27,
+        "neutron_amount": 32,
+        "electron_amount": 27,
+        "exp_threshold": 2600
+        },
+        {
+        "symbol": "Ni",
+        "element_name": "Nickel",
+        "color": [0.6, 0.6, 0.6, 1],
+        "proton_amount": 28,
+        "neutron_amount": 31,
+        "electron_amount": 28,
+        "exp_threshold": 2700
+        },
+        {
+        "symbol": "Cu",
+        "element_name": "Copper",
+        "color": [0.8, 0.5, 0.2, 1],
+        "proton_amount": 29,
+        "neutron_amount": 35,
+        "electron_amount": 29,
+        "exp_threshold": 2800
+        },
+        {
+        "symbol": "Zn",
+        "element_name": "Zinc",
+        "color": [0.6, 0.6, 0.8, 1],
+        "proton_amount": 30,
+        "neutron_amount": 35,
+        "electron_amount": 30,
+        "exp_threshold": 2900
+        },
+        {
+            "symbol": "Ga",
+            "element_name": "Gallium",
+            "color": [0.76, 0.56, 0.6, 1],
+            "proton_amount": 31,
+            "neutron_amount": 39,
+            "electron_amount": 31,
+            "exp_threshold": 3000
+          },
+          {
+            "symbol": "Ge",
+            "element_name": "Germanium",
+            "color": [0.4, 0.56, 0.56, 1],
+            "proton_amount": 32,
+            "neutron_amount": 41,
+            "electron_amount": 32,
+            "exp_threshold": 3100
+          },
+          {
+            "symbol": "As",
+            "element_name": "Arsenic",
+            "color": [0.74, 0.5, 0.89, 1],
+            "proton_amount": 33,
+            "neutron_amount": 42,
+            "electron_amount": 33,
+            "exp_threshold": 3200
+          },
+          {
+            "symbol": "Se",
+            "element_name": "Selenium",
+            "color": [1.0, 0.63, 0.0, 1],
+            "proton_amount": 34,
+            "neutron_amount": 45,
+            "electron_amount": 34,
+            "exp_threshold": 3300
+          },
+          {
+            "symbol": "Br",
+            "element_name": "Bromine",
+            "color": [0.65, 0.16, 0.16, 1],
+            "proton_amount": 35,
+            "neutron_amount": 45,
+            "electron_amount": 35,
+            "exp_threshold": 3400
+          },
+          {
+            "symbol": "Kr",
+            "element_name": "Krypton",
+            "color": [0.36, 0.72, 0.82, 1],
+            "proton_amount": 36,
+            "neutron_amount": 48,
+            "electron_amount": 36,
+            "exp_threshold": 3500
+          },
+          {
+            "symbol": "Rb",
+            "element_name": "Rubidium",
+            "color": [0.88, 0.14, 0.33, 1],
+            "proton_amount": 37,
+            "neutron_amount": 48,
+            "electron_amount": 37,
+            "exp_threshold": 3600
+          },
+          {
+            "symbol": "Sr",
+            "element_name": "Strontium",
+            "color": [0.0, 0.79, 0.33, 1],
+            "proton_amount": 38,
+            "neutron_amount": 50,
+            "electron_amount": 38,
+            "exp_threshold": 3700
+          },
+          {
+            "symbol": "Y",
+            "element_name": "Yttrium",
+            "color": [0.58, 1.0, 1.0, 1],
+            "proton_amount": 39,
+            "neutron_amount": 50,
+            "electron_amount": 39,
+            "exp_threshold": 3800
+          },
+          {
+            "symbol": "Zr",
+            "element_name": "Zirconium",
+            "color": [0.58, 0.88, 0.88, 1],
+            "proton_amount": 40,
+            "neutron_amount": 51,
+            "electron_amount": 40,
+            "exp_threshold": 3900
+          },
+          {
+            "symbol": "Nb",
+            "element_name": "Niobium",
+            "color": [0.45, 0.76, 0.79, 1],
+            "proton_amount": 41,
+            "neutron_amount": 52,
+            "electron_amount": 41,
+            "exp_threshold": 4000
+          },
+          {
+            "symbol": "Mo",
+            "element_name": "Molybdenum",
+            "color": [0.33, 0.71, 0.71, 1],
+            "proton_amount": 42,
+            "neutron_amount": 54,
+            "electron_amount": 42,
+            "exp_threshold": 4100
+          },
+          {
+            "symbol": "Tc",
+            "element_name": "Technetium",
+            "color": [0.23, 0.62, 0.62, 1],
+            "proton_amount": 43,
+            "neutron_amount": 55,
+            "electron_amount": 43,
+            "exp_threshold": 4200
+          },
+          {
+            "symbol": "Ru",
+            "element_name": "Ruthenium",
+            "color": [0.14, 0.56, 0.56, 1],
+            "proton_amount": 44,
+            "neutron_amount": 57,
+            "electron_amount": 44,
+            "exp_threshold": 4300
+          },
+          {
+            "symbol": "Rh",
+            "element_name": "Rhodium",
+            "color": [0.04, 0.49, 0.55, 1],
+            "proton_amount": 45,
+            "neutron_amount": 58,
+            "electron_amount": 45,
+            "exp_threshold": 4400
+          },
+          {
+            "symbol": "Pd",
+            "element_name": "Palladium",
+            "color": [0.0, 0.41, 0.52, 1],
+            "proton_amount": 46,
+            "neutron_amount": 60,
+            "electron_amount": 46,
+            "exp_threshold": 4500
+          },
+          {
+            "symbol": "Ag",
+            "element_name": "Silver",
+            "color": [0.75, 0.75, 0.75, 1],
+            "proton_amount": 47,
+            "neutron_amount": 61,
+            "electron_amount": 47,
+            "exp_threshold": 4600
+          },
+          {
+            "symbol": "Cd",
+            "element_name": "Cadmium",
+            "color": [1.0, 0.85, 0.56, 1],
+            "proton_amount": 48,
+            "neutron_amount": 64,
+            "electron_amount": 48,
+            "exp_threshold": 4700
+          },
+          {
+            "symbol": "In",
+            "element_name": "Indium",
+            "color": [0.65, 0.46, 0.45, 1],
+            "proton_amount": 49,
+            "neutron_amount": 66,
+            "electron_amount": 49,
+            "exp_threshold": 4800
+          },
+          {
+            "symbol": "Sn",
+            "element_name": "Tin",
+            "color": [0.4, 0.5, 0.5, 1],
+            "proton_amount": 50,
+            "neutron_amount": 69,
+            "electron_amount": 50,
+            "exp_threshold": 4900
+          },
+          {
+            "symbol": "Sb",
+            "element_name": "Antimony",
+            "color": [0.62, 0.39, 0.71, 1],
+            "proton_amount": 51,
+            "neutron_amount": 71,
+            "electron_amount": 51,
+            "exp_threshold": 5000
+          },
+          {
+            "symbol": "Te",
+            "element_name": "Tellurium",
+            "color": [0.83, 0.48, 0.0, 1],
+            "proton_amount": 52,
+            "neutron_amount": 76,
+            "electron_amount": 52,
+            "exp_threshold": 5100
+          },
+          {
+            "symbol": "I",
+            "element_name": "Iodine",
+            "color": [0.58, 0.0, 0.58, 1],
+            "proton_amount": 53,
+            "neutron_amount": 74,
+            "electron_amount": 53,
+            "exp_threshold": 5200
+          },
+          {
+            "symbol": "Xe",
+            "element_name": "Xenon",
+            "color": [0.26, 0.62, 0.69, 1],
+            "proton_amount": 54,
+            "neutron_amount": 77,
+            "electron_amount": 54,
+            "exp_threshold": 5300
+          },
+          {
+            "symbol": "Cs",
+            "element_name": "Cesium",
+            "color": [0.88, 0.61, 0.14, 1],
+            "proton_amount": 55,
+            "neutron_amount": 78,
+            "electron_amount": 55,
+            "exp_threshold": 5400
+          },
+          {
+            "symbol": "Ba",
+            "element_name": "Barium",
+            "color": [0.0, 0.79, 0.33, 1],
+            "proton_amount": 56,
+            "neutron_amount": 81,
+            "electron_amount": 56,
+            "exp_threshold": 5500
+          },
+          {
+            "symbol": "La",
+            "element_name": "Lanthanum",
+            "color": [0.44, 0.83, 1.0, 1],
+            "proton_amount": 57,
+            "neutron_amount": 82,
+            "electron_amount": 57,
+            "exp_threshold": 5600
+          },
+          {
+            "symbol": "Ce",
+            "element_name": "Cerium",
+            "color": [1.0, 1.0, 0.78, 1],
+            "proton_amount": 58,
+            "neutron_amount": 82,
+            "electron_amount": 58,
+            "exp_threshold": 5700
+          },
+          {
+            "symbol": "Pr",
+            "element_name": "Praseodymium",
+            "color": [0.85, 1.0, 0.78, 1],
+            "proton_amount": 59,
+            "neutron_amount": 82,
+            "electron_amount": 59,
+            "exp_threshold": 5800
+          },
+          {
+            "symbol": "Nd",
+            "element_name": "Neodymium",
+            "color": [0.78, 1.0, 0.78, 1],
+            "proton_amount": 60,
+            "neutron_amount": 84,
+            "electron_amount": 60,
+            "exp_threshold": 5900
+          },
+          {
+            "symbol": "Pm",
+            "element_name": "Promethium",
+            "color": [0.64, 1.0, 0.78, 1],
+            "proton_amount": 61,
+            "neutron_amount": 84,
+            "electron_amount": 61,
+            "exp_threshold": 6000
+          },
+          {
+            "symbol": "Sm",
+            "element_name": "Samarium",
+            "color": [0.56, 1.0, 0.78, 1],
+            "proton_amount": 62,
+            "neutron_amount": 88,
+            "electron_amount": 62,
+            "exp_threshold": 6100
+          },
+          {
+            "symbol": "Eu",
+            "element_name": "Europium",
+            "color": [0.38, 1.0, 0.78, 1],
+            "proton_amount": 63,
+            "neutron_amount": 89,
+            "electron_amount": 63,
+            "exp_threshold": 6200
+          },
+          {
+            "symbol": "Gd",
+            "element_name": "Gadolinium",
+            "color": [0.27, 1.0, 0.78, 1],
+            "proton_amount": 64,
+            "neutron_amount": 93,
+            "electron_amount": 64,
+            "exp_threshold": 6300
+          },
+          {
+            "symbol": "Tb",
+            "element_name": "Terbium",
+            "color": [0.19, 1.0, 0.78, 1],
+            "proton_amount": 65,
+            "neutron_amount": 94,
+            "electron_amount": 65,
+            "exp_threshold": 6400
+          },
+          {
+            "symbol": "Dy",
+            "element_name": "Dysprosium",
+            "color": [0.12, 1.0, 0.78, 1],
+            "proton_amount": 66,
+            "neutron_amount": 97,
+            "electron_amount": 66,
+            "exp_threshold": 6500
+          },
+          {
+            "symbol": "Ho",
+            "element_name": "Holmium",
+            "color": [0.0, 1.0, 0.61, 1],
+            "proton_amount": 67,
+            "neutron_amount": 98,
+            "electron_amount": 67,
+            "exp_threshold": 6600
+          },
+          {
+            "symbol": "Er",
+            "element_name": "Erbium",
+            "color": [0.0, 0.9, 0.46, 1],
+            "proton_amount": 68,
+            "neutron_amount": 99,
+            "electron_amount": 68,
+            "exp_threshold": 6700
+          },
+          {
+            "symbol": "Tm",
+            "element_name": "Thulium",
+            "color": [0.0, 0.83, 0.32, 1],
+            "proton_amount": 69,
+            "neutron_amount": 100,
+            "electron_amount": 69,
+            "exp_threshold": 6800
+          },
+          {
+            "symbol": "Yb",
+            "element_name": "Ytterbium",
+            "color": [0.0, 0.75, 0.22, 1],
+            "proton_amount": 70,
+            "neutron_amount": 103,
+            "electron_amount": 70,
+            "exp_threshold": 6900
+          },
+          {
+            "symbol": "Lu",
+            "element_name": "Lutetium",
+            "color": [0.0, 0.67, 0.14, 1],
+            "proton_amount": 71,
+            "neutron_amount": 104,
+            "electron_amount": 71,
+            "exp_threshold": 7000
+          },
+          {
+            "symbol": "Hf",
+            "element_name": "Hafnium",
+            "color": [0.3, 0.76, 1.0, 1],
+            "proton_amount": 72,
+            "neutron_amount": 106,
+            "electron_amount": 72,
+            "exp_threshold": 7100
+          },
+          {
+            "symbol": "Ta",
+            "element_name": "Tantalum",
+            "color": [0.3, 0.65, 1.0, 1],
+            "proton_amount": 73,
+            "neutron_amount": 108,
+            "electron_amount": 73,
+            "exp_threshold": 7200
+          },
+          {
+            "symbol": "W",
+            "element_name": "Tungsten",
+            "color": [0.13, 0.58, 0.84, 1],
+            "proton_amount": 74,
+            "neutron_amount": 110,
+            "electron_amount": 74,
+            "exp_threshold": 7300
+          },
+          {
+            "symbol": "Re",
+            "element_name": "Rhenium",
+            "color": [0.15, 0.49, 0.67, 1],
+            "proton_amount": 75,
+            "neutron_amount": 111,
+            "electron_amount": 75,
+            "exp_threshold": 7400
+          },
+          {
+            "symbol": "Os",
+            "element_name": "Osmium",
+            "color": [0.15, 0.4, 0.59, 1],
+            "proton_amount": 76,
+            "neutron_amount": 114,
+            "electron_amount": 76,
+            "exp_threshold": 7500
+          },
+          {
+            "symbol": "Ir",
+            "element_name": "Iridium",
+            "color": [0.09, 0.33, 0.53, 1],
+            "proton_amount": 77,
+            "neutron_amount": 115,
+            "electron_amount": 77,
+            "exp_threshold": 7600
+          },
+          {
+            "symbol": "Pt",
+            "element_name": "Platinum",
+            "color": [0.96, 0.93, 0.82, 1],
+            "proton_amount": 78,
+            "neutron_amount": 117,
+            "electron_amount": 78,
+            "exp_threshold": 7700
+          },
+          {
+            "symbol": "Au",
+            "element_name": "Gold",
+            "color": [1.0, 0.84, 0.0, 1],
+            "proton_amount": 79,
+            "neutron_amount": 118,
+            "electron_amount": 79,
+            "exp_threshold": 7800
+          },
+          {
+            "symbol": "Hg",
+            "element_name": "Mercury",
+            "color": [0.88, 0.88, 0.9, 1],
+            "proton_amount": 80,
+            "neutron_amount": 121,
+            "electron_amount": 80,
+            "exp_threshold": 7900
+          },
+          {
+            "symbol": "Tl",
+            "element_name": "Thallium",
+            "color": [0.65, 0.33, 0.3, 1],
+            "proton_amount": 81,
+            "neutron_amount": 123,
+            "electron_amount": 81,
+            "exp_threshold": 8000
+          },
+          {
+            "symbol": "Pb",
+            "element_name": "Lead",
+            "color": [0.34, 0.35, 0.38, 1],
+            "proton_amount": 82,
+            "neutron_amount": 125,
+            "electron_amount": 82,
+            "exp_threshold": 8100
+          },
+          {
+            "symbol": "Bi",
+            "element_name": "Bismuth",
+            "color": [0.62, 0.31, 0.71, 1],
+            "proton_amount": 83,
+            "neutron_amount": 126,
+            "electron_amount": 83,
+            "exp_threshold": 8200
+          },
+          {
+            "symbol": "Po",
+            "element_name": "Polonium",
+            "color": [0.67, 0.36, 0.0, 1],
+            "proton_amount": 84,
+            "neutron_amount": 125,
+            "electron_amount": 84,
+            "exp_threshold": 8300
+          },
+          {
+            "symbol": "At",
+            "element_name": "Astatine",
+            "color": [0.46, 0.31, 0.59, 1],
+            "proton_amount": 85,
+            "neutron_amount": 125,
+            "electron_amount": 85,
+            "exp_threshold": 8400
+          },
+          {
+            "symbol": "Rn",
+            "element_name": "Radon",
+            "color": [0.26, 0.51, 0.59, 1],
+            "proton_amount": 86,
+            "neutron_amount": 136,
+            "electron_amount": 86,
+            "exp_threshold": 8500
+          },
+          {
+            "symbol": "Fr",
+            "element_name": "Francium",
+            "color": [0.91, 0.26, 0.35, 1],
+            "proton_amount": 87,
+            "neutron_amount": 136,
+            "electron_amount": 87,
+            "exp_threshold": 8600
+          },
+          {
+            "symbol": "Ra",
+            "element_name": "Radium",
+            "color": [0.0, 0.49, 0.0, 1],
+            "proton_amount": 88,
+            "neutron_amount": 138,
+            "electron_amount": 88,
+            "exp_threshold": 8700
+          },
+          {
+            "symbol": "Ac",
+            "element_name": "Actinium",
+            "color": [0.44, 0.67, 0.98, 1],
+            "proton_amount": 89,
+            "neutron_amount": 138,
+            "electron_amount": 89,
+            "exp_threshold": 8800
+          },
+          {
+            "symbol": "Th",
+            "element_name": "Thorium",
+            "color": [0.0, 0.73, 1.0, 1],
+            "proton_amount": 90,
+            "neutron_amount": 142,
+            "electron_amount": 90,
+            "exp_threshold": 8900
+          },
+          {
+            "symbol": "Pa",
+            "element_name": "Protactinium",
+            "color": [0.0, 0.63, 1.0, 1],
+            "proton_amount": 91,
+            "neutron_amount": 140,
+            "electron_amount": 91,
+            "exp_threshold": 9000
+          },
+          {
+            "symbol": "U",
+            "element_name": "Uranium",
+            "color": [0.0, 0.56, 0.78, 1],
+            "proton_amount": 92,
+            "neutron_amount": 146,
+            "electron_amount": 92,
+            "exp_threshold": 9100
+          },
+          {
+            "symbol": "Np",
+            "element_name": "Neptunium",
+            "color": [0.0, 0.5, 0.67, 1],
+            "proton_amount": 93,
+            "neutron_amount": 144,
+            "electron_amount": 93,
+            "exp_threshold": 9200
+          },
+          {
+            "symbol": "Pu",
+            "element_name": "Plutonium",
+            "color": [0.0, 0.42, 0.58, 1],
+            "proton_amount": 94,
+            "neutron_amount": 150,
+            "electron_amount": 94,
+            "exp_threshold": 9300
+          },
+          {
+            "symbol": "Am",
+            "element_name": "Americium",
+            "color": [0.33, 0.36, 0.95, 1],
+            "proton_amount": 95,
+            "neutron_amount": 148,
+            "electron_amount": 95,
+            "exp_threshold": 9400
+          },
+          {
+            "symbol": "Cm",
+            "element_name": "Curium",
+            "color": [0.47, 0.36, 0.89, 1],
+            "proton_amount": 96,
+            "neutron_amount": 151,
+            "electron_amount": 96,
+            "exp_threshold": 9500
+          },
+          {
+            "symbol": "Bk",
+            "element_name": "Berkelium",
+            "color": [0.54, 0.31, 0.89, 1],
+            "proton_amount": 97,
+            "neutron_amount": 150,
+            "electron_amount": 97,
+            "exp_threshold": 9600
+          },
+          {
+            "symbol": "Cf",
+            "element_name": "Californium",
+            "color": [0.63, 0.21, 0.83, 1],
+            "proton_amount": 98,
+            "neutron_amount": 153,
+            "electron_amount": 98,
+            "exp_threshold": 9700
+          },
+          {
+            "symbol": "Es",
+            "element_name": "Einsteinium",
+            "color": [0.7, 0.12, 0.83, 1],
+            "proton_amount": 99,
+            "neutron_amount": 153,
+            "electron_amount": 99,
+            "exp_threshold": 9800
+          },
+          {
+            "symbol": "Fm",
+            "element_name": "Fermium",
+            "color": [0.7, 0.12, 0.73, 1],
+            "proton_amount": 100,
+            "neutron_amount": 157,
+            "electron_amount": 100,
+            "exp_threshold": 9900
+          },
+          {
+            "symbol": "Md",
+            "element_name": "Mendelevium",
+            "color": [0.7, 0.05, 0.65, 1],
+            "proton_amount": 101,
+            "neutron_amount": 157,
+            "electron_amount": 101,
+            "exp_threshold": 10000
+          },
+          {
+            "symbol": "No",
+            "element_name": "Nobelium",
+            "color": [0.74, 0.05, 0.53, 1],
+            "proton_amount": 102,
+            "neutron_amount": 157,
+            "electron_amount": 102,
+            "exp_threshold": 10100
+          },
+          {
+            "symbol": "Lr",
+            "element_name": "Lawrencium",
+            "color": [0.78, 0.0, 0.4, 1],
+            "proton_amount": 103,
+            "neutron_amount": 159,
+            "electron_amount": 103,
+            "exp_threshold": 10200
+          },
+          {
+            "symbol": "Rf",
+            "element_name": "Rutherfordium",
+            "color": [0.8, 0.0, 0.35, 1],
+            "proton_amount": 104,
+            "neutron_amount": 163,
+            "electron_amount": 104,
+            "exp_threshold": 10300
+          },
+          {
+            "symbol": "Db",
+            "element_name": "Dubnium",
+            "color": [0.82, 0.0, 0.31, 1],
+            "proton_amount": 105,
+            "neutron_amount": 163,
+            "electron_amount": 105,
+            "exp_threshold": 10400
+          },
+          {
+            "symbol": "Sg",
+            "element_name": "Seaborgium",
+            "color": [0.85, 0.0, 0.27, 1],
+            "proton_amount": 106,
+            "neutron_amount": 163,
+            "electron_amount": 106,
+            "exp_threshold": 10500
+          },
+          {
+            "symbol": "Bh",
+            "element_name": "Bohrium",
+            "color": [0.88, 0.0, 0.22, 1],
+            "proton_amount": 107,
+            "neutron_amount": 163,
+            "electron_amount": 107,
+            "exp_threshold": 10600
+          },
+          {
+            "symbol": "Hs",
+            "element_name": "Hassium",
+            "color": [0.9, 0.0, 0.18, 1],
+            "proton_amount": 108,
+            "neutron_amount": 169,
+            "electron_amount": 108,
+            "exp_threshold": 10700
+          },
+          {
+            "symbol": "Mt",
+            "element_name": "Meitnerium",
+            "color": [0.92, 0.0, 0.15, 1],
+            "proton_amount": 109,
+            "neutron_amount": 169,
+            "electron_amount": 109,
+            "exp_threshold": 10800
+          },
+          {
+            "symbol": "Ds",
+            "element_name": "Darmstadtium",
+            "color": [0.93, 0.0, 0.13, 1],
+            "proton_amount": 110,
+            "neutron_amount": 171,
+            "electron_amount": 110,
+            "exp_threshold": 10900
+          },
+          {
+            "symbol": "Rg",
+            "element_name": "Roentgenium",
+            "color": [0.94, 0.0, 0.11, 1],
+            "proton_amount": 111,
+            "neutron_amount": 171,
+            "electron_amount": 111,
+            "exp_threshold": 11000
+          },
+          {
+            "symbol": "Cn",
+            "element_name": "Copernicium",
+            "color": [0.95, 0.0, 0.09, 1],
+            "proton_amount": 112,
+            "neutron_amount": 173,
+            "electron_amount": 112,
+            "exp_threshold": 11100
+          },
+          {
+            "symbol": "Nh",
+            "element_name": "Nihonium",
+            "color": [0.96, 0.0, 0.07, 1],
+            "proton_amount": 113,
+            "neutron_amount": 173,
+            "electron_amount": 113,
+            "exp_threshold": 11200
+          },
+          {
+            "symbol": "Fl",
+            "element_name": "Flerovium",
+            "color": [0.97, 0.0, 0.05, 1],
+            "proton_amount": 114,
+            "neutron_amount": 175,
+            "electron_amount": 114,
+            "exp_threshold": 11300
+          },
+          {
+            "symbol": "Mc",
+            "element_name": "Moscovium",
+            "color": [0.98, 0.0, 0.03, 1],
+            "proton_amount": 115,
+            "neutron_amount": 175,
+            "electron_amount": 115,
+            "exp_threshold": 11400
+          },
+          {
+            "symbol": "Lv",
+            "element_name": "Livermorium",
+            "color": [0.99, 0.0, 0.01, 1],
+            "proton_amount": 116,
+            "neutron_amount": 177,
+            "electron_amount": 116,
+            "exp_threshold": 11500
+          },
+          {
+            "symbol": "Ts",
+            "element_name": "Tennessine",
+            "color": [0.99, 0.01, 0.0, 1],
+            "proton_amount": 117,
+            "neutron_amount": 177,
+            "electron_amount": 117,
+            "exp_threshold": 11600
+          },
+          {
+            "symbol": "Og",
+            "element_name": "Oganesson",
+            "color": [0.98, 0.02, 0.02, 1],
+            "proton_amount": 118,
+            "neutron_amount": 176,
+            "electron_amount": 118,
+            "exp_threshold": 11700
+          }
+    ]
+  }

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cw6wecljvx5l3"]
+
+[ext_resource type="Script" uid="uid://b66gvi32gitwg" path="res://resources/scripts/atom/atom_area.gd" id="1_wloeh"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_k5r2r"]
+radius = 0.389759
+
+[node name="core_area" type="Area3D" groups=["core_area"]]
+transform = Transform3D(0.693276, 0, 0.720672, 0, 1, 0, -0.720672, 0, 0.693276, 0, 0, 0)
+script = ExtResource("1_wloeh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_k5r2r")
+
+[connection signal="mouse_entered" from="." to="." method="_on_area_3d_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_area_3d_mouse_exited"]

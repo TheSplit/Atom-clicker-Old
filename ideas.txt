@@ -1,0 +1,57 @@
+1. Particle Accelerator / Akcelerator Cząsteczek
+
+    Basic Accelerator / Podstawowy Akcelerator
+    High-Energy Collider / Kolider Wysokiej Energii
+    Super Collider / Superkolider
+
+2. Atomic Reactor (Fusion/Fission) / Reaktor Atomowy (Fuzja/Fizja)
+
+    Fusion Reactor / Reaktor Fuzji
+    Deuterium-Tritium Fusion / Fuzja Deuterium-Trytu
+    Tokamak Reactor / Reaktor Tokamak
+    Fission Reactor / Reaktor Fizji
+    Uranium Fission / Fizja Uranu
+    Plutonium Fission / Fizja Plutonu
+    Breeder Reactor / Reaktor Rozmnażający
+
+3. Quantum Computing / Komputery Kwantowe
+
+    Basic Quantum Processor / Podstawowy Procesor Kwantowy
+    Quantum Entanglement / Splątanie Kwantowe
+    Quantum Superposition / Superpozycja Kwantowa
+
+4. Neutron Source / Źródło Neutronów
+
+    Neutron Generator / Generator Neutronów
+    Neutron Reflector / Reflektor Neutronów
+    Neutron Star / Gwiazda Neutronowa
+
+5. Antimatter Production / Produkcja Antymaterii
+
+    Antimatter Synthesizer / Syntezator Antymaterii
+    Antimatter Collider / Kolider Antymaterii
+    Antimatter Containment / Magazynowanie Antymaterii
+
+6. Atom Smashing Collider / Kolider Rozbijający Atomy
+
+    Basic Collider / Podstawowy Kolider
+    Hadron Collider / Kolider Hadronów
+    Grand Collider / Wielki Kolider
+
+7. Particle Beam Accelerators / Akceleratory Wiązek Cząsteczek
+
+    Electron Beam / Wiązka Elektronów
+    Proton Beam / Wiązka Protonów
+    Ion Beam / Wiązka Jonów
+
+8. Gravitational Manipulator / Manipulacja Grawitacją
+
+    Gravitational Lensing / Soczewkowanie Grawitacyjne
+    Gravitational Compression / Kompresja Grawitacyjna
+    Black Hole Generator / Generator Czarnych Dziur
+
+Additional Ideas / Dodatkowe Pomysły:
+
+    Vacuum Chamber / Komora Próżniowa
+    Atomic Clock / Zegar Atomowy
+    Neutrino Detection / Wykrywanie Neutrino

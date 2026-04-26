@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://u52xjxdenvud"]
+
+[node name="random_generator" type="Node2D"]

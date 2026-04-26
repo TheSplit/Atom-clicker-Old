@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://cdn3hk6s3xyf6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_56v43"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_ceymu"]
+material = SubResource("StandardMaterial3D_56v43")
+
+[sub_resource type="Curve" id="Curve_wc5ld"]
+_data = [Vector2(0, 0.101124), 0.0, 0.0, 0, 0, Vector2(0.237569, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_l0xyf"]
+offsets = PackedFloat32Array(0, 0.264516)
+colors = PackedColorArray(0.730546, 0, 0.0990428, 1, 0.837376, 0.596987, 3.85046e-07, 1)
+
+[node name="CPUParticles3D" type="CPUParticles3D"]
+emitting = false
+amount = 20
+one_shot = true
+explosiveness = 1.0
+mesh = SubResource("SphereMesh_ceymu")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 1.0
+linear_accel_min = 10.9
+linear_accel_max = 10.9
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_curve = SubResource("Curve_wc5ld")
+color_ramp = SubResource("Gradient_l0xyf")

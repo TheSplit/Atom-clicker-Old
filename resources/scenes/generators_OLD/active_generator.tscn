@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bajabwr14vhgi"]
+
+[sub_resource type="Resource" id="Resource_ts6bk"]
+metadata/__load_path__ = "res://resources/scripts/upgrades/active_functionality.gd"
+
+[node name="active_generator" type="Node2D"]
+script = SubResource("Resource_ts6bk")

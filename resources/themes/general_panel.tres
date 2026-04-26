@@ -1,0 +1,11 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://c76uqo7cw72cj"]
+
+[ext_resource type="Texture2D" uid="uid://b6kw3kj7gnh4o" path="res://resources/sprites/UI/general_border.png" id="1_mff87"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mri3c"]
+texture = ExtResource("1_mff87")
+
+[resource]
+Button/styles/disabled = null
+Button/styles/normal = null
+Panel/styles/panel = SubResource("StyleBoxTexture_mri3c")

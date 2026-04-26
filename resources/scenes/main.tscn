@@ -1,0 +1,506 @@
+[gd_scene load_steps=49 format=3 uid="uid://6agqovnpi2gn"]
+
+[ext_resource type="Script" uid="uid://dp4536k0cle5t" path="res://resources/scripts/main.gd" id="1_8kyod"]
+[ext_resource type="PackedScene" uid="uid://nlvf85n12d31" path="res://resources/scenes/atom/atom.tscn" id="2_r1egt"]
+[ext_resource type="Texture2D" uid="uid://cli83qmpjsx0p" path="res://resources/sprites/background/tile_500x500_1742645261223.png" id="3_rdsm1"]
+[ext_resource type="Shader" uid="uid://1xyql7lt3d41" path="res://resources/shaders/scroll.gdshader" id="4_rdsm1"]
+[ext_resource type="PackedScene" uid="uid://cg07en4hee2hi" path="res://resources/scenes/UI.tscn" id="4_rh04d"]
+[ext_resource type="Script" uid="uid://dbvwjp0mtutp2" path="res://resources/scripts/element/element_data.gd" id="6_wua2b"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rdsm1"]
+shader = ExtResource("4_rdsm1")
+shader_parameter/speed_x = 0.2
+shader_parameter/speed_y = 0.1
+
+[sub_resource type="Resource" id="Resource_115m8"]
+script = ExtResource("6_wua2b")
+symbol = "H"
+element_name = "Hydrogen"
+color = Color(0.712262, 0.314301, 0.927205, 1)
+proton_amount = 1
+neutron_amount = 0
+exp_threshold = 0
+electron_amount = 1
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_hko6m"]
+script = ExtResource("6_wua2b")
+symbol = "He"
+element_name = "Helium"
+color = Color(0.264912, 0.251457, 0.640297, 1)
+proton_amount = 2
+neutron_amount = 2
+exp_threshold = 100
+electron_amount = 2
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_1rhuc"]
+script = ExtResource("6_wua2b")
+symbol = "Li"
+element_name = "Lithium"
+color = Color(1, 0.769033, 0.80708, 1)
+proton_amount = 3
+neutron_amount = 4
+exp_threshold = 200
+electron_amount = 3
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_2etjp"]
+script = ExtResource("6_wua2b")
+symbol = "Be"
+element_name = "Beryllium"
+color = Color(49, 87, 136, 1)
+proton_amount = 5
+neutron_amount = 6
+exp_threshold = 300
+electron_amount = 5
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_msc0a"]
+script = ExtResource("6_wua2b")
+symbol = "B"
+element_name = "Boron"
+color = Color(49, 87, 136, 1)
+proton_amount = 5
+neutron_amount = 6
+exp_threshold = 400
+electron_amount = 5
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_4ahqe"]
+script = ExtResource("6_wua2b")
+symbol = "C"
+element_name = "Carbon"
+color = Color(49, 87, 136, 1)
+proton_amount = 6
+neutron_amount = 6
+exp_threshold = 500
+electron_amount = 6
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_n5a6o"]
+script = ExtResource("6_wua2b")
+symbol = "N"
+element_name = "Nitrogen"
+color = Color(49, 87, 136, 1)
+proton_amount = 7
+neutron_amount = 6
+exp_threshold = 600
+electron_amount = 6
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_00rud"]
+script = ExtResource("6_wua2b")
+symbol = "O"
+element_name = "Oxygen"
+color = Color(49, 87, 136, 1)
+proton_amount = 8
+neutron_amount = 8
+exp_threshold = 700
+electron_amount = 8
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_kydri"]
+script = ExtResource("6_wua2b")
+symbol = "F"
+element_name = "Fluorine"
+color = Color(49, 87, 136, 1)
+proton_amount = 9
+neutron_amount = 10
+exp_threshold = 800
+electron_amount = 9
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_rk4dc"]
+script = ExtResource("6_wua2b")
+symbol = "Ne"
+element_name = "Neon"
+color = Color(49, 87, 136, 1)
+proton_amount = 10
+neutron_amount = 10
+exp_threshold = 900
+electron_amount = 10
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_wwtxb"]
+script = ExtResource("6_wua2b")
+symbol = "Na"
+element_name = "Sodium"
+color = Color(49, 87, 136, 1)
+proton_amount = 11
+neutron_amount = 12
+exp_threshold = 1000
+electron_amount = 12
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_xl2mk"]
+script = ExtResource("6_wua2b")
+symbol = "Mg"
+element_name = "Magnesium"
+color = Color(49, 87, 136, 1)
+proton_amount = 12
+neutron_amount = 12
+exp_threshold = 0
+electron_amount = 12
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_3ogjh"]
+script = ExtResource("6_wua2b")
+symbol = "Al"
+element_name = "Aluminium"
+color = Color(49, 87, 136, 1)
+proton_amount = 13
+neutron_amount = 14
+exp_threshold = 1300
+electron_amount = 13
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_2ohiq"]
+script = ExtResource("6_wua2b")
+symbol = "Si"
+element_name = "Silicon"
+color = Color(49, 87, 136, 1)
+proton_amount = 14
+neutron_amount = 14
+exp_threshold = 1400
+electron_amount = 14
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_3rv37"]
+script = ExtResource("6_wua2b")
+symbol = "P"
+element_name = "Phosphorus"
+color = Color(49, 87, 136, 1)
+proton_amount = 15
+neutron_amount = 16
+exp_threshold = 1500
+electron_amount = 15
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_wuopv"]
+script = ExtResource("6_wua2b")
+symbol = "S"
+element_name = "Sulfur"
+color = Color(49, 87, 136, 1)
+proton_amount = 16
+neutron_amount = 16
+exp_threshold = 1600
+electron_amount = 16
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_cvpqo"]
+script = ExtResource("6_wua2b")
+symbol = "Ch"
+element_name = "Chlorine"
+color = Color(49, 87, 136, 1)
+proton_amount = 17
+neutron_amount = 18
+exp_threshold = 1700
+electron_amount = 17
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_o38y4"]
+script = ExtResource("6_wua2b")
+symbol = "Ar"
+element_name = "Argon"
+color = Color(49, 87, 136, 1)
+proton_amount = 18
+neutron_amount = 22
+exp_threshold = 1800
+electron_amount = 18
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_svl1g"]
+script = ExtResource("6_wua2b")
+symbol = "K"
+element_name = "Potassium"
+color = Color(49, 87, 136, 1)
+proton_amount = 19
+neutron_amount = 20
+exp_threshold = 1900
+electron_amount = 19
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_6w782"]
+script = ExtResource("6_wua2b")
+symbol = "Ca"
+element_name = "Calcium"
+color = Color(49, 87, 136, 1)
+proton_amount = 20
+neutron_amount = 20
+exp_threshold = 2000
+electron_amount = 20
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_wua2b"]
+script = ExtResource("6_wua2b")
+symbol = "Sc"
+element_name = "Scandium"
+color = Color(49, 87, 136, 1)
+proton_amount = 21
+neutron_amount = 24
+exp_threshold = 2100
+electron_amount = 21
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_wvwmv"]
+script = ExtResource("6_wua2b")
+symbol = "Ti"
+element_name = "Titanium"
+color = Color(49, 87, 136, 1)
+proton_amount = 22
+neutron_amount = 26
+exp_threshold = 2200
+electron_amount = 22
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_r0tc7"]
+script = ExtResource("6_wua2b")
+symbol = "V"
+element_name = "Vanadium"
+color = Color(49, 87, 136, 1)
+proton_amount = 23
+neutron_amount = 28
+exp_threshold = 2300
+electron_amount = 23
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_bf3j7"]
+script = ExtResource("6_wua2b")
+symbol = "Cr"
+element_name = "Chromium"
+color = Color(49, 87, 136, 1)
+proton_amount = 24
+neutron_amount = 28
+exp_threshold = 2400
+electron_amount = 24
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_udu54"]
+script = ExtResource("6_wua2b")
+symbol = "Mn"
+element_name = "Manganese"
+color = Color(49, 87, 136, 1)
+proton_amount = 25
+neutron_amount = 30
+exp_threshold = 2500
+electron_amount = 25
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_fnme6"]
+script = ExtResource("6_wua2b")
+symbol = "Fe"
+element_name = "Iron"
+color = Color(49, 87, 136, 1)
+proton_amount = 26
+neutron_amount = 30
+exp_threshold = 2600
+electron_amount = 26
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_21dmo"]
+script = ExtResource("6_wua2b")
+symbol = "Ni"
+element_name = "Nickel"
+color = Color(49, 87, 136, 1)
+proton_amount = 28
+neutron_amount = 31
+exp_threshold = 2800
+electron_amount = 28
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_gf58j"]
+script = ExtResource("6_wua2b")
+symbol = "Cu"
+element_name = "Copper"
+color = Color(49, 87, 136, 1)
+proton_amount = 29
+neutron_amount = 35
+exp_threshold = 3000
+electron_amount = 29
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_p0ecr"]
+script = ExtResource("6_wua2b")
+symbol = "Zn"
+element_name = "Zinc"
+color = Color(49, 87, 136, 1)
+proton_amount = 30
+neutron_amount = 35
+exp_threshold = 3200
+electron_amount = 30
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_7v30n"]
+script = ExtResource("6_wua2b")
+symbol = "Ga"
+element_name = "Gallium"
+color = Color(49, 87, 136, 1)
+proton_amount = 31
+neutron_amount = 39
+exp_threshold = 3400
+electron_amount = 31
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_uow2x"]
+script = ExtResource("6_wua2b")
+symbol = "Ge"
+element_name = "Germanium"
+color = Color(49, 87, 136, 1)
+proton_amount = 32
+neutron_amount = 41
+exp_threshold = 3600
+electron_amount = 32
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_kxpw3"]
+script = ExtResource("6_wua2b")
+symbol = "As"
+element_name = "Arsenic"
+color = Color(49, 87, 136, 1)
+proton_amount = 33
+neutron_amount = 42
+exp_threshold = 3800
+electron_amount = 33
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_8ng24"]
+script = ExtResource("6_wua2b")
+symbol = "Se"
+element_name = "Selenium"
+color = Color(49, 87, 136, 1)
+proton_amount = 34
+neutron_amount = 45
+exp_threshold = 4000
+electron_amount = 34
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_263n6"]
+script = ExtResource("6_wua2b")
+symbol = "Br"
+element_name = "Bromine"
+color = Color(49, 87, 136, 1)
+proton_amount = 35
+neutron_amount = 45
+exp_threshold = 4200
+electron_amount = 35
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_lejsi"]
+script = ExtResource("6_wua2b")
+symbol = "Kr"
+element_name = "Krypton"
+color = Color(49, 87, 136, 1)
+proton_amount = 36
+neutron_amount = 48
+exp_threshold = 4400
+electron_amount = 36
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_epw1a"]
+script = ExtResource("6_wua2b")
+symbol = "Rb"
+element_name = "Rubidium"
+color = Color(49, 87, 136, 1)
+proton_amount = 37
+neutron_amount = 48
+exp_threshold = 4600
+electron_amount = 37
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_o6vin"]
+script = ExtResource("6_wua2b")
+symbol = "Sr"
+element_name = "Strontium"
+color = Color(49, 87, 136, 1)
+proton_amount = 38
+neutron_amount = 50
+exp_threshold = 4800
+electron_amount = 38
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_lw340"]
+script = ExtResource("6_wua2b")
+symbol = "Y"
+element_name = "Yttrium"
+color = Color(49, 87, 136, 1)
+proton_amount = 39
+neutron_amount = 50
+exp_threshold = 5000
+electron_amount = 39
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_yw6kw"]
+script = ExtResource("6_wua2b")
+symbol = "Nb"
+element_name = "Niobium"
+color = Color(49, 87, 136, 1)
+proton_amount = 41
+neutron_amount = 52
+exp_threshold = 5200
+electron_amount = 41
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Resource" id="Resource_jwufc"]
+script = ExtResource("6_wua2b")
+symbol = "Mo"
+element_name = "Molybdenum"
+color = Color(49, 87, 136, 1)
+proton_amount = 42
+neutron_amount = 54
+exp_threshold = 0
+electron_amount = 42
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="Environment" id="Environment_rdsm1"]
+ambient_light_source = 2
+ambient_light_color = Color(0.964706, 0.898039, 0.584314, 1)
+ambient_light_sky_contribution = 0.09
+ambient_light_energy = 1.72
+reflected_light_source = 2
+tonemap_exposure = 7.86
+sdfgi_bounce_feedback = 0.0
+sdfgi_min_cell_size = 0.0015625
+sdfgi_cascade0_distance = 0.1
+sdfgi_max_distance = 1.6
+sdfgi_energy = 1.91
+
+[node name="main" type="Node3D"]
+script = ExtResource("1_8kyod")
+
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -11
+
+[node name="TextureRect" type="TextureRect" parent="Background"]
+material = SubResource("ShaderMaterial_rdsm1")
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_rdsm1")
+stretch_mode = 1
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+msaa_2d = 3
+msaa_3d = 3
+vrs_mode = 2
+vrs_update_mode = 2
+size = Vector2i(1920, 1080)
+render_target_update_mode = 4
+
+[node name="UI" parent="SubViewportContainer/SubViewport" instance=ExtResource("4_rh04d")]
+layer = 0
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" groups=["camera"]]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -4.15879, 0.625519, -6.76283)
+
+[node name="atom" parent="SubViewportContainer/SubViewport" instance=ExtResource("2_r1egt")]
+transform = Transform3D(1, 0, 0, 5.55112e-17, 1, 0, -7.10543e-15, 0, 1, 0, -2.98023e-08, 0)
+elements = Array[ExtResource("6_wua2b")]([SubResource("Resource_115m8"), SubResource("Resource_hko6m"), SubResource("Resource_1rhuc"), SubResource("Resource_2etjp"), SubResource("Resource_msc0a"), SubResource("Resource_4ahqe"), SubResource("Resource_n5a6o"), SubResource("Resource_00rud"), SubResource("Resource_kydri"), SubResource("Resource_rk4dc"), SubResource("Resource_wwtxb"), SubResource("Resource_xl2mk"), SubResource("Resource_3ogjh"), SubResource("Resource_2ohiq"), SubResource("Resource_3rv37"), SubResource("Resource_wuopv"), SubResource("Resource_cvpqo"), SubResource("Resource_o38y4"), SubResource("Resource_svl1g"), SubResource("Resource_6w782"), SubResource("Resource_wua2b"), SubResource("Resource_wvwmv"), SubResource("Resource_r0tc7"), SubResource("Resource_bf3j7"), SubResource("Resource_udu54"), SubResource("Resource_fnme6"), SubResource("Resource_fnme6"), SubResource("Resource_21dmo"), SubResource("Resource_gf58j"), SubResource("Resource_p0ecr"), SubResource("Resource_7v30n"), SubResource("Resource_uow2x"), SubResource("Resource_kxpw3"), SubResource("Resource_8ng24"), SubResource("Resource_263n6"), SubResource("Resource_lejsi"), SubResource("Resource_epw1a"), SubResource("Resource_o6vin"), SubResource("Resource_lw340"), SubResource("Resource_yw6kw"), SubResource("Resource_jwufc"), null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewportContainer/SubViewport"]
+environment = SubResource("Environment_rdsm1")

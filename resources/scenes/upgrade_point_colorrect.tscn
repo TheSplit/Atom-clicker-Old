@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://crptp073iv370"]
+
+[node name="ColorRect" type="ColorRect"]
+custom_minimum_size = Vector2(5, 5)
+size_flags_horizontal = 3
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0

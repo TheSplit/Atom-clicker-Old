@@ -1,0 +1,59 @@
+[gd_scene load_steps=8 format=3 uid="uid://dfhp28he8saff"]
+
+[ext_resource type="Script" uid="uid://nh25nasp63w8" path="res://resources/scripts/passive_generator/passive_generator.gd" id="1_yhwka"]
+[ext_resource type="PackedScene" uid="uid://cm1jytw7r2c05" path="res://resources/scenes/particles/energy_amount_particle.tscn" id="2_7vsrq"]
+[ext_resource type="Texture2D" uid="uid://bjsbm2ppkvijj" path="res://resources/sprites/upgrades/accelerators/linear/000.png" id="3_nyy1p"]
+[ext_resource type="Texture2D" uid="uid://bgby4gs66wlpd" path="res://resources/sprites/upgrades/accelerators/linear/001.png" id="4_q2rkm"]
+[ext_resource type="Texture2D" uid="uid://cbxcw2exwfomp" path="res://resources/sprites/upgrades/accelerators/linear/002.png" id="5_q32r8"]
+[ext_resource type="Texture2D" uid="uid://cgar7j5gd4iar" path="res://resources/sprites/upgrades/accelerators/linear/003.png" id="6_t8hw8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_85lfu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_nyy1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_q2rkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_q32r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t8hw8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="PassiveGenerator" type="Control" node_paths=PackedStringArray("timer", "anim", "margin_container")]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 200.0
+offset_bottom = 200.0
+script = ExtResource("1_yhwka")
+timer = NodePath("AnimContainer/Anim/Timer")
+anim = NodePath("AnimContainer/Anim")
+margin_container = NodePath("AnimContainer")
+energy_amount_particle = ExtResource("2_7vsrq")
+
+[node name="AnimContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 200.0
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 2
+
+[node name="Anim" type="AnimatedSprite2D" parent="AnimContainer"]
+position = Vector2(10, 10)
+sprite_frames = SubResource("SpriteFrames_85lfu")
+centered = false
+
+[node name="Timer" type="Timer" parent="AnimContainer/Anim"]
+autostart = true
+
+[connection signal="timeout" from="AnimContainer/Anim/Timer" to="." method="_on_timer_timeout"]

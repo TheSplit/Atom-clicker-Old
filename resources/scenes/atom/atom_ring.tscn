@@ -1,0 +1,38 @@
+[gd_scene load_steps=8 format=3 uid="uid://beapwsfy2ecn2"]
+
+[ext_resource type="PackedScene" uid="uid://c6xuljx230clv" path="res://resources/models/atom/source/ring.fbx" id="1_gyntn"]
+[ext_resource type="Script" uid="uid://dnhijjxxdo7d8" path="res://resources/scripts/atom/atom_ring.gd" id="1_v3xft"]
+[ext_resource type="Script" uid="uid://cnni8uwmgoyk" path="res://resources/scripts/atom/ring_path.gd" id="2_eq6iy"]
+[ext_resource type="Script" uid="uid://f16a6fhf3jba" path="res://resources/scripts/atom/ring.gd" id="2_v8oo4"]
+[ext_resource type="PackedScene" uid="uid://c1n60aup6d3p3" path="res://resources/scenes/atom/electron.tscn" id="2_xgv1g"]
+[ext_resource type="PackedScene" uid="uid://c70aiyaiawkxc" path="res://resources/scenes/atom/path_follow_3d.tscn" id="3_v3xft"]
+
+[sub_resource type="Curve3D" id="Curve3D_8ii2o"]
+closed = true
+_data = {
+"points": PackedVector3Array(-4.05471e-08, 0, 0.927609, -4.05471e-08, 0, -0.927609, 1.205, 0, 0, 0.803333, 0, -0.463805, -0.803333, 0, 0.463805, -0.6025, 0, -1.04356, -0.803333, 0, -0.463805, 0.803333, 0, 0.463805, -0.6025, 0, 1.04356),
+"tilts": PackedFloat32Array(0, 0, 0)
+}
+point_count = 3
+
+[node name="atom_ring" type="Node3D" node_paths=PackedStringArray("path", "marker") groups=["atom_ring"]]
+script = ExtResource("1_v3xft")
+path = NodePath("ring/Path3D")
+electron = ExtResource("2_xgv1g")
+path_follow = ExtResource("3_v3xft")
+electron_amount = 1
+marker = NodePath("Marker3D")
+
+[node name="Marker3D" type="Marker3D" parent="."]
+transform = Transform3D(1.26269, 0, 0.136012, 0, 1.27, 0, -0.136012, 0, 1.26269, 0.455812, 0.0314991, -1.47667)
+
+[node name="ring" parent="." instance=ExtResource("1_gyntn")]
+transform = Transform3D(1.27, 0, 0, 0, 1.27, 0, 0, 0, 1.27, 0, 0, 0)
+script = ExtResource("2_v8oo4")
+
+[node name="Path3D" type="Path3D" parent="ring"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0187465, -0.0379131)
+curve = SubResource("Curve3D_8ii2o")
+script = ExtResource("2_eq6iy")
+radius = 1.205
+point_count = 3

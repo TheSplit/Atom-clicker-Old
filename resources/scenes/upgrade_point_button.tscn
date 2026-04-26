@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://b3lou56xl0as"]
+
+[ext_resource type="Theme" uid="uid://c76uqo7cw72cj" path="res://resources/themes/general_panel.tres" id="1_fyct1"]
+[ext_resource type="Texture2D" uid="uid://dtbeq4qi8sk01" path="res://resources/sprites/basic_accelerator.png" id="1_rxwky"]
+[ext_resource type="Script" uid="uid://cpmsper5l18hl" path="res://resources/scripts/ui/upgrade_point_button.gd" id="2_0sw8p"]
+[ext_resource type="PackedScene" uid="uid://bir3oid8bg6r7" path="res://resources/scenes/UI/tooltip.tscn" id="3_0sw8p"]
+
+[node name="upgrade_point_button" type="Button" node_paths=PackedStringArray("price_label")]
+custom_minimum_size = Vector2(140, 140)
+offset_right = 140.0
+offset_bottom = 140.0
+theme = ExtResource("1_fyct1")
+icon = ExtResource("1_rxwky")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("2_0sw8p")
+price_label = NodePath("CenterContainer/price_label")
+tooltip = ExtResource("3_0sw8p")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 148.0
+offset_bottom = 176.0
+
+[node name="price_label" type="Label" parent="CenterContainer"]
+layout_mode = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

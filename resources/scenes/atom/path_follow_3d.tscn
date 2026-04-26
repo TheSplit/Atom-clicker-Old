@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c70aiyaiawkxc"]
+
+[ext_resource type="Script" uid="uid://jqqqujqps0wq" path="res://resources/scripts/atom/ring_path_follow.gd" id="1_4brvu"]
+
+[node name="PathFollow3D" type="PathFollow3D"]
+script = ExtResource("1_4brvu")

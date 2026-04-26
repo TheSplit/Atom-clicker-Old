@@ -1,0 +1,61 @@
+[gd_scene load_steps=7 format=3 uid="uid://c4ntlom4ebfof"]
+
+[ext_resource type="Script" uid="uid://cj5kxj3ab22l" path="res://resources/scripts/upgrades/upgrade.gd" id="1_4c408"]
+[ext_resource type="Texture2D" uid="uid://bmg8c0fvlj1by" path="res://resources/sprites/UI/lock_icon.jpg" id="2_o80na"]
+[ext_resource type="Theme" uid="uid://c76uqo7cw72cj" path="res://resources/themes/general_panel.tres" id="5_4c408"]
+[ext_resource type="Theme" uid="uid://dfcoxwhon6jin" path="res://resources/themes/default_font.tres" id="5_ddh7b"]
+[ext_resource type="PackedScene" uid="uid://b3lou56xl0as" path="res://resources/scenes/upgrade_point_button.tscn" id="5_mri3c"]
+[ext_resource type="PackedScene" uid="uid://crptp073iv370" path="res://resources/scenes/upgrade_point_colorrect.tscn" id="6_ayl2u"]
+
+[node name="Upgrade" type="Control" node_paths=PackedStringArray("button_container", "label")]
+layout_mode = 3
+anchors_preset = 0
+size_flags_vertical = 3
+mouse_filter = 1
+script = ExtResource("1_4c408")
+lock_icon = ExtResource("2_o80na")
+upgrade_point_button = ExtResource("5_mri3c")
+upgrade_point_colorrect = ExtResource("6_ayl2u")
+button_container = NodePath("Panel/CenterContainer/button_container")
+label = NodePath("Panel/HBoxContainer/Label")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 832.0
+offset_bottom = 245.0
+mouse_filter = 1
+theme = ExtResource("5_4c408")
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 65.0
+offset_right = 823.0
+offset_bottom = 215.0
+
+[node name="button_container" type="HBoxContainer" parent="Panel/CenterContainer"]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+offset_left = 16.0
+offset_top = 7.0
+offset_right = 816.0
+offset_bottom = 62.0
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="Panel/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("5_ddh7b")
+theme_override_font_sizes/font_size = 35
+text = "Sample name"
+
+[node name="ColorRect" type="ColorRect" parent="Panel/HBoxContainer"]
+custom_minimum_size = Vector2(5, 5)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0

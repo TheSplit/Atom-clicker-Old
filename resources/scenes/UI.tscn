@@ -1,0 +1,425 @@
+[gd_scene load_steps=53 format=3 uid="uid://cg07en4hee2hi"]
+
+[ext_resource type="Script" uid="uid://bttvh12vsfd2b" path="res://resources/scripts/ui/ui.gd" id="1_ajadc"]
+[ext_resource type="Theme" uid="uid://dfcoxwhon6jin" path="res://resources/themes/default_font.tres" id="2_6563b"]
+[ext_resource type="Theme" uid="uid://c76uqo7cw72cj" path="res://resources/themes/general_panel.tres" id="2_ptj3g"]
+[ext_resource type="Script" uid="uid://co8h1nvo28hbn" path="res://resources/scripts/ui/score.gd" id="2_v8gke"]
+[ext_resource type="Texture2D" uid="uid://b6kw3kj7gnh4o" path="res://resources/sprites/UI/general_border.png" id="3_l0uor"]
+[ext_resource type="Script" uid="uid://cbgf75n58qdx8" path="res://resources/scripts/upgrade_points/passive_upgrade_point.gd" id="3_obvvx"]
+[ext_resource type="Script" uid="uid://ck30mcjyipbsa" path="res://resources/scripts/ui/experience.gd" id="4_6563b"]
+[ext_resource type="Script" uid="uid://do043yu37gauy" path="res://resources/scripts/upgrade_points/active_update_point.gd" id="4_heh0s"]
+[ext_resource type="Script" uid="uid://duu06k73c4x2s" path="res://resources/scripts/upgrade_points/upgrade_point.gd" id="5_heh0s"]
+[ext_resource type="PackedScene" uid="uid://c4ntlom4ebfof" path="res://resources/scenes/upgrade.tscn" id="5_v8gke"]
+[ext_resource type="Texture2D" uid="uid://dm0wy1gy5su7h" path="res://resources/sprites/upgrades/accelerators/linear/generator #1.png" id="7_cw8vs"]
+[ext_resource type="PackedScene" uid="uid://bkh4clpt3ybk0" path="res://resources/scenes/element/element.tscn" id="7_j5glo"]
+[ext_resource type="Script" uid="uid://dbvwjp0mtutp2" path="res://resources/scripts/element/element_data.gd" id="8_7s3vw"]
+[ext_resource type="Script" uid="uid://dpkyxyvftstse" path="res://resources/scripts/upgrade_points/semi_upgrade_point.gd" id="10_7kr0c"]
+[ext_resource type="Texture2D" uid="uid://64tc82dcwto5" path="res://resources/sprites/particles/spark.png" id="11_heu0s"]
+[ext_resource type="Script" uid="uid://br0tmh04wd3wg" path="res://resources/scripts/upgrade_points/random_upgrade_point.gd" id="12_hnifh"]
+[ext_resource type="Texture2D" uid="uid://bjsbm2ppkvijj" path="res://resources/sprites/upgrades/accelerators/linear/000.png" id="13_qlmmq"]
+[ext_resource type="Texture2D" uid="uid://bgby4gs66wlpd" path="res://resources/sprites/upgrades/accelerators/linear/001.png" id="14_0jtun"]
+[ext_resource type="Texture2D" uid="uid://cbxcw2exwfomp" path="res://resources/sprites/upgrades/accelerators/linear/002.png" id="15_qccx6"]
+[ext_resource type="Texture2D" uid="uid://cgar7j5gd4iar" path="res://resources/sprites/upgrades/accelerators/linear/003.png" id="16_28dv5"]
+[ext_resource type="Texture2D" uid="uid://ch1jt5jcwcsv6" path="res://resources/sprites/upgrades/accelerators/linear/generator #2.png" id="17_28dv5"]
+[ext_resource type="Texture2D" uid="uid://721kkfsmr57u" path="res://resources/sprites/upgrades/accelerators/linear/generator #3.png" id="18_k6fq3"]
+[ext_resource type="Texture2D" uid="uid://dc5pykb7u1i31" path="res://resources/sprites/particles/hexagon.png" id="20_0jtun"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j5glo"]
+texture = ExtResource("3_l0uor")
+
+[sub_resource type="Resource" id="Resource_k6fq3"]
+script = ExtResource("8_7s3vw")
+symbol = "H"
+element_name = "Hydrogen"
+color = Color(49, 87, 136, 1)
+proton_amount = 1
+neutron_amount = 0
+exp_threshold = 0
+electron_amount = 0
+metadata/_custom_type_script = "uid://dbvwjp0mtutp2"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l0uor"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_qlmmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0jtun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qccx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_28dv5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_ajadc"]
+script = ExtResource("3_obvvx")
+delay = 1.0
+value = 1
+impact_frame = 0
+sprite_frames = SubResource("SpriteFrames_l0uor")
+icon = ExtResource("7_cw8vs")
+price = 60
+title = "Linear Accelerator"
+description = "Generates 1 unit of energy per second."
+metadata/_custom_type_script = "uid://ysvf4ml1d7d8"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cw8vs"]
+
+[sub_resource type="Resource" id="Resource_nv1s3"]
+script = ExtResource("3_obvvx")
+delay = 4.0
+value = 20
+impact_frame = 0
+sprite_frames = SubResource("SpriteFrames_cw8vs")
+icon = ExtResource("17_28dv5")
+price = 400
+title = "Magnetic Induction Accelerator"
+description = "Generates a sweet batch of 20 energy every 4 seconds."
+metadata/_custom_type_script = "uid://cbgf75n58qdx8"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7kr0c"]
+
+[sub_resource type="Resource" id="Resource_efbai"]
+script = ExtResource("3_obvvx")
+delay = 1.0
+value = 4
+impact_frame = 0
+sprite_frames = SubResource("SpriteFrames_7kr0c")
+icon = ExtResource("18_k6fq3")
+price = 1000
+title = "Plasma Accelerator"
+description = "Rapid engines of the plasma accelerator generate 4 energy every second."
+metadata/_custom_type_script = "uid://cbgf75n58qdx8"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_heu0s"]
+
+[sub_resource type="Resource" id="Resource_qlmmq"]
+script = ExtResource("3_obvvx")
+delay = 30.0
+value = 1000
+impact_frame = 0
+sprite_frames = SubResource("SpriteFrames_heu0s")
+icon = ExtResource("7_cw8vs")
+price = 7000
+title = "Synchrotron"
+description = "The strong syncroton is able to generate a massive amount of 1000 energy every 30 seconds."
+metadata/_custom_type_script = "uid://cbgf75n58qdx8"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hnifh"]
+
+[sub_resource type="Resource" id="Resource_0jtun"]
+script = ExtResource("3_obvvx")
+delay = 5.0
+value = 60
+impact_frame = 0
+sprite_frames = SubResource("SpriteFrames_hnifh")
+icon = ExtResource("7_cw8vs")
+price = 11000
+title = "Tevatron"
+description = "Tevatrons' immense engines are capable of generating 60 units of energy every five seconds."
+metadata/_custom_type_script = "uid://cbgf75n58qdx8"
+
+[sub_resource type="Resource" id="Resource_cw8vs"]
+script = ExtResource("4_heh0s")
+multiply_amount = 0.0
+add_amount = 1
+icon = ExtResource("7_cw8vs")
+price = 200
+title = "Fusion Reactor"
+description = "The fusion reactor makes you able to generate one more energy every click."
+metadata/_custom_type_script = "uid://do043yu37gauy"
+
+[sub_resource type="Resource" id="Resource_7kr0c"]
+script = ExtResource("4_heh0s")
+multiply_amount = 0.0
+add_amount = 2
+icon = ExtResource("17_28dv5")
+price = 600
+title = "Deuterium-Tritium Fusion Reactor"
+description = "Deuterium-Tritium Fusion Reactors' powerful neutron collectors are able to generate 2 more energy every click."
+metadata/_custom_type_script = "uid://do043yu37gauy"
+
+[sub_resource type="Resource" id="Resource_heu0s"]
+script = ExtResource("4_heh0s")
+multiply_amount = 2.0
+add_amount = 0
+icon = ExtResource("18_k6fq3")
+price = 1000
+title = "Tokamak Reactor"
+description = "Tremendous Tokamak Reactors' plasma heaters are able to multiply your energy per click by 2!"
+metadata/_custom_type_script = "uid://do043yu37gauy"
+
+[sub_resource type="Resource" id="Resource_qccx6"]
+script = ExtResource("4_heh0s")
+multiply_amount = 0.0
+add_amount = 10
+icon = ExtResource("18_k6fq3")
+price = 9000
+title = "Plutonium Fission Reactor"
+description = "Extreme heat gathered in Plutonium Fission Reactor increases energy gain per click by 10."
+metadata/_custom_type_script = "uid://do043yu37gauy"
+
+[sub_resource type="Resource" id="Resource_28dv5"]
+script = ExtResource("4_heh0s")
+multiply_amount = 3.0
+add_amount = 5
+icon = ExtResource("18_k6fq3")
+price = 25000
+title = " ITER"
+description = "The boundless limits of the ITER reactor triple energy gained per click and increase the amount gained by 5."
+metadata/_custom_type_script = "uid://do043yu37gauy"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ptj3g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_heu0s")
+}],
+"loop": true,
+"name": &"beam",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_hnifh"]
+script = ExtResource("10_7kr0c")
+max_delay = 2.0
+max_duration = 4.0
+autoclick_delay = 0.5
+sprite_frames = SubResource("SpriteFrames_ptj3g")
+particle_texture = ExtResource("11_heu0s")
+icon = ExtResource("7_cw8vs")
+price = 0
+title = "Proton Accelerator"
+description = "Sample text"
+metadata/_custom_type_script = "uid://dpkyxyvftstse"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qccx6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_0jtun")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_rpvbf"]
+script = ExtResource("10_7kr0c")
+max_delay = 60.0
+max_duration = 4.0
+autoclick_delay = 0.1
+sprite_frames = SubResource("SpriteFrames_qccx6")
+particle_texture = ExtResource("20_0jtun")
+icon = ExtResource("17_28dv5")
+price = 100
+title = "Proton beam"
+description = "Sample text"
+metadata/_custom_type_script = "uid://dpkyxyvftstse"
+
+[sub_resource type="Resource" id="Resource_pk7rh"]
+script = ExtResource("10_7kr0c")
+max_delay = 60.0
+max_duration = 4.0
+autoclick_delay = 0.5
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://dpkyxyvftstse"
+
+[sub_resource type="Resource" id="Resource_acdru"]
+script = ExtResource("10_7kr0c")
+max_delay = 60.0
+max_duration = 4.0
+autoclick_delay = 0.5
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://dpkyxyvftstse"
+
+[sub_resource type="Resource" id="Resource_scq75"]
+script = ExtResource("10_7kr0c")
+max_delay = 60.0
+max_duration = 4.0
+autoclick_delay = 0.5
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://dpkyxyvftstse"
+
+[sub_resource type="Resource" id="Resource_ibhrx"]
+script = ExtResource("12_hnifh")
+chance = 0.0
+multiply_amount = 0.0
+add_amount = 0
+icon = ExtResource("7_cw8vs")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://br0tmh04wd3wg"
+
+[sub_resource type="Resource" id="Resource_85dgx"]
+script = ExtResource("12_hnifh")
+chance = 0.0
+multiply_amount = 0.0
+add_amount = 0
+icon = ExtResource("17_28dv5")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://br0tmh04wd3wg"
+
+[sub_resource type="Resource" id="Resource_8augk"]
+script = ExtResource("12_hnifh")
+chance = 0.0
+multiply_amount = 0.0
+add_amount = 0
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://br0tmh04wd3wg"
+
+[sub_resource type="Resource" id="Resource_4r1r3"]
+script = ExtResource("12_hnifh")
+chance = 0.0
+multiply_amount = 0.0
+add_amount = 0
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Sample text"
+description = "Sample text"
+metadata/_custom_type_script = "uid://br0tmh04wd3wg"
+
+[sub_resource type="Resource" id="Resource_4tp48"]
+script = ExtResource("12_hnifh")
+chance = 0.0
+multiply_amount = 0.0
+add_amount = 0
+icon = ExtResource("18_k6fq3")
+price = 100
+title = "Black Hole Generator"
+description = "Sample text"
+metadata/_custom_type_script = "uid://br0tmh04wd3wg"
+
+[node name="UI" type="CanvasLayer" node_paths=PackedStringArray("score", "element", "element_label", "exp") groups=["UI"]]
+script = ExtResource("1_ajadc")
+score = NodePath("Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/CenterContainer/Score")
+element = NodePath("Control/Element")
+element_label = NodePath("Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/MarginContainer/CenterContainer2/Element")
+exp = NodePath("Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/CenterContainer3/Exp")
+
+[node name="Control" type="Node2D" parent="."]
+position = Vector2(-76, 45)
+metadata/_edit_group_ = true
+
+[node name="InfoPanel" type="PanelContainer" parent="Control"]
+offset_left = 313.0
+offset_top = 792.0
+offset_right = 950.0
+offset_bottom = 1018.0
+theme = ExtResource("2_ptj3g")
+theme_override_styles/panel = SubResource("StyleBoxTexture_j5glo")
+metadata/_edit_group_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/InfoPanel"]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="Control/InfoPanel/HBoxContainer"]
+custom_minimum_size = Vector2(0.525, 6.91)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/InfoPanel/HBoxContainer/Control"]
+layout_mode = 2
+offset_left = 4.0
+offset_right = 546.0
+offset_bottom = 226.0
+theme_override_constants/margin_left = 235
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer"]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Score" type="Label" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/CenterContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_6563b")
+theme_override_font_sizes/font_size = 25
+text = "Energy: 0"
+script = ExtResource("2_v8gke")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_bottom = 45
+
+[node name="CenterContainer2" type="CenterContainer" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="Element" type="Label" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/MarginContainer/CenterContainer2"]
+layout_mode = 2
+theme = ExtResource("2_6563b")
+theme_override_constants/line_spacing = -80
+theme_override_font_sizes/font_size = 60
+text = "Hydrogen
+"
+
+[node name="CenterContainer3" type="CenterContainer" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Exp" type="Label" parent="Control/InfoPanel/HBoxContainer/Control/MarginContainer/VBoxContainer/CenterContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_6563b")
+theme_override_font_sizes/font_size = 25
+text = "Exp: 0"
+script = ExtResource("4_6563b")
+
+[node name="Element" parent="Control" instance=ExtResource("7_j5glo")]
+offset_left = 373.0
+offset_top = 840.0
+offset_right = 502.0
+offset_bottom = 969.0
+data = SubResource("Resource_k6fq3")
+
+[node name="Upgrades" type="VBoxContainer" parent="."]
+offset_left = 1059.0
+offset_top = 32.0
+offset_right = 1897.0
+offset_bottom = 1074.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+metadata/_edit_group_ = true
+
+[node name="Upgrade" parent="Upgrades" instance=ExtResource("5_v8gke")]
+layout_mode = 2
+upgrade_name = "Accelerators"
+upgrades = Array[ExtResource("5_heh0s")]([SubResource("Resource_ajadc"), SubResource("Resource_nv1s3"), SubResource("Resource_efbai"), SubResource("Resource_qlmmq"), SubResource("Resource_0jtun")])
+
+[node name="Upgrade2" parent="Upgrades" instance=ExtResource("5_v8gke")]
+layout_mode = 2
+upgrade_name = "Fusion Reactors"
+upgrades = Array[ExtResource("5_heh0s")]([SubResource("Resource_cw8vs"), SubResource("Resource_7kr0c"), SubResource("Resource_heu0s"), SubResource("Resource_qccx6"), SubResource("Resource_28dv5")])
+
+[node name="Upgrade3" parent="Upgrades" instance=ExtResource("5_v8gke")]
+layout_mode = 2
+upgrade_name = "Beam Accelerators"
+upgrades = Array[ExtResource("5_heh0s")]([SubResource("Resource_hnifh"), SubResource("Resource_rpvbf"), SubResource("Resource_pk7rh"), SubResource("Resource_acdru"), SubResource("Resource_scq75")])
+
+[node name="Upgrade4" parent="Upgrades" instance=ExtResource("5_v8gke")]
+layout_mode = 2
+upgrade_name = "Gravitational Manipulators"
+upgrades = Array[ExtResource("5_heh0s")]([SubResource("Resource_ibhrx"), SubResource("Resource_85dgx"), SubResource("Resource_8augk"), SubResource("Resource_4r1r3"), SubResource("Resource_4tp48")])

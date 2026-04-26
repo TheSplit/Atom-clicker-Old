@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://rlros0q34hd5"]
+
+[node name="semi_generator" type="Node2D"]

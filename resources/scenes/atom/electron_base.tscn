@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://bie3ctbjksaug"]
+
+[ext_resource type="PackedScene" uid="uid://c8q1v73jgaqsu" path="res://resources/models/atom/source/electron.fbx" id="1_ka1co"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pfhbl"]
+metallic = 0.74
+
+[node name="electron" instance=ExtResource("1_ka1co")]
+
+[node name="Atom_025" parent="." index="0"]
+material_override = SubResource("StandardMaterial3D_pfhbl")

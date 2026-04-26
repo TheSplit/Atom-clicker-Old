@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://curi3at1jnoeo"]
+
+[sub_resource type="Resource" id="Resource_8ktme"]
+metadata/__load_path__ = "res://resources/scripts/functionality.gd"
+
+[node name="functionality" type="Node"]
+script = SubResource("Resource_8ktme")

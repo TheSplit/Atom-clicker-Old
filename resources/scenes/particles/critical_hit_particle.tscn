@@ -1,0 +1,73 @@
+[gd_scene load_steps=7 format=3 uid="uid://dnodb2c0cf1es"]
+
+[ext_resource type="Script" uid="uid://dx7x1xfltvydn" path="res://resources/scripts/particles/critical_hit_particle.gd" id="1_i5poh"]
+[ext_resource type="Theme" uid="uid://cwtvi2ex3eixd" path="res://resources/themes/unique.tres" id="2_i5poh"]
+[ext_resource type="FontFile" uid="uid://dr20q0whs2cd2" path="res://resources/fonts/Renogare-Regular.otf" id="3_tytro"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_i5poh"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="Curve" id="Curve_ndo03"]
+_data = [Vector2(0, 15.7303), 0.0, 0.0, 0, 0, Vector2(0.209524, -195.506), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_tytro"]
+offsets = PackedFloat32Array(0, 0.331522)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="critical_hit_particle" type="Node2D" node_paths=PackedStringArray("emitter", "crit_label", "stat_label")]
+script = ExtResource("1_i5poh")
+emitter = NodePath("CPUParticles2D")
+crit_label = NodePath("SubViewport/Control/Crit_label")
+stat_label = NodePath("SubViewport/Control/CenterContainer/Stat_label")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 1
+texture = SubResource("ViewportTexture_i5poh")
+lifetime = 3.96
+one_shot = true
+randomness = 1.0
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 43.1
+initial_velocity_max = 43.1
+linear_accel_min = 15.52
+linear_accel_max = 15.52
+linear_accel_curve = SubResource("Curve_ndo03")
+color_ramp = SubResource("Gradient_tytro")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+size = Vector2i(155, 50)
+
+[node name="Control" type="Control" parent="SubViewport"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="SubViewport/Control"]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 20.0
+offset_right = 98.0
+offset_bottom = 60.0
+
+[node name="Stat_label" type="Label" parent="SubViewport/Control/CenterContainer"]
+layout_mode = 2
+theme = ExtResource("2_i5poh")
+text = "x0, +0"
+
+[node name="Crit_label" type="Label" parent="SubViewport/Control"]
+layout_mode = 0
+offset_right = 153.0
+offset_bottom = 31.0
+theme = ExtResource("2_i5poh")
+theme_override_colors/font_color = Color(0.0862745, 1, 0.113725, 1)
+theme_override_fonts/font = ExtResource("3_tytro")
+theme_override_font_sizes/font_size = 26
+text = "Critical hit!"
+
+[connection signal="finished" from="CPUParticles2D" to="." method="on_finished"]

@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://cm1jytw7r2c05"]
+
+[ext_resource type="Script" uid="uid://v2oy5ujkntl5" path="res://resources/scripts/particles/energy_amount_particle.gd" id="1_4t4ru"]
+[ext_resource type="Theme" uid="uid://dfcoxwhon6jin" path="res://resources/themes/default_font.tres" id="2_j2ka6"]
+[ext_resource type="FontFile" uid="uid://dr20q0whs2cd2" path="res://resources/fonts/Renogare-Regular.otf" id="3_j2ka6"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_g6tgn"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="Curve" id="Curve_4t4ru"]
+_data = [Vector2(0.333333, 1.93258), 0.0, 0.0, 0, 0, Vector2(0.442857, 0), -4.97419, -4.97419, 0, 0]
+point_count = 2
+metadata/_snap_count = 2
+
+[node name="energy_amount_particle" type="Node2D" node_paths=PackedStringArray("emitter", "label")]
+script = ExtResource("1_4t4ru")
+emitter = NodePath("CPUParticles2D")
+label = NodePath("SubViewport/Label")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 1
+texture = SubResource("ViewportTexture_g6tgn")
+lifetime = 3.96
+one_shot = true
+randomness = 1.0
+direction = Vector2(100, 0)
+spread = 69.91
+gravity = Vector2(0, 300)
+initial_velocity_min = 56.6
+initial_velocity_max = 119.49
+damping_max = 13.207
+scale_amount_curve = SubResource("Curve_4t4ru")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+size = Vector2i(40, 20)
+
+[node name="Label" type="Label" parent="SubViewport"]
+offset_right = 40.0
+offset_bottom = 23.0
+theme = ExtResource("2_j2ka6")
+theme_override_fonts/font = ExtResource("3_j2ka6")
+text = "4000"
+
+[connection signal="finished" from="CPUParticles2D" to="." method="on_finished"]

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ej17s52prlnw"]
+
+[sub_resource type="Resource" id="Resource_2dw8l"]
+metadata/__load_path__ = "res://resources/scripts/active.gd"
+
+[node name="active" type="Node"]
+script = SubResource("Resource_2dw8l")
